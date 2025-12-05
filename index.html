@@ -1,212 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amresh Kumar Nirala | Full Stack Developer</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amresh Kumar Nirala | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Navbar -->
-    <header class="top-header">
-        <div class="logo">Amresh<span>.</span></div>
-        <nav>
-            <a href="#home" class="nav-link active">Home</a>
-            <a href="#about" class="nav-link">About</a>
-            <a href="#skills" class="nav-link">Skills</a>
-            <a href="#projects" class="nav-link">Projects</a>
-            <a href="#experience" class="nav-link">Experience</a>
-            <a href="#contact" class="nav-link">Contact</a>
-        </nav>
-        <button id="themeToggle" class="btn-ghost">🌙</button>
-    </header>
+  <!-- Top Navigation -->
+  <header class="top-nav">
+    <div class="logo">Amresh<span>.</span></div>
+    <nav class="nav-links">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+  </header>
 
-    <!-- Hero / Home -->
-    <section id="home" class="hero">
-        <div class="hero-left">
-            <p class="tag">Full Stack Developer • Java • MERN • AI</p>
-            <h1>Hi, I'm <span class="highlight">Amresh Kumar Nirala</span></h1>
-            <h2>I build <span id="roleText"></span></h2>
-            <p class="hero-text">
-                Passionate about creating full stack applications, AI-powered systems and solving
-                real-world problems using Java, JavaScript, and modern web technologies.
-            </p>
-            <div class="hero-actions">
-                <a href="#" class="btn-primary" id="downloadResumeBtn">Download Resume</a>
-                <a href="https://github.com/ammunirala" target="_blank" class="btn-secondary">GitHub Profile</a>
-            </div>
-            <div class="hero-meta">
-                <span>📍 Dehradun, India</span>
-                <span>📧 aariyanirala1@gmail.com</span>
-            </div>
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="section hero reveal" data-section>
+      <div class="hero-left">
+        <p class="hero-tag">Full Stack Developer • Java • MERN • AI</p>
+        <h1>Hi, I'm <span class="accent">Amresh Kumar Nirala</span></h1>
+        <h2>I build <span id="typewriterRole"></span></h2>
+        <p className="hero-text">
+          I love building clean UIs, scalable backends and AI-powered applications that solve real-world problems.
+        </p>
+        <div class="hero-actions">
+          <a
+            href="#projects"
+            class="btn btn-primary"
+          >
+            View Projects
+          </a>
+          <a
+            href="https://github.com/ammunirala"
+            target="_blank"
+            class="btn btn-outline"
+          >
+            GitHub Profile
+          </a>
         </div>
-        <div class="hero-right">
-    <div class="hero-card">
-        <h3>Current Focus</h3>
-        <ul>
-            <li>Backend development with Node.js & Express</li>
-            <li>Building full stack apps using modern JavaScript & Next.js</li>
-            <li>Improving fundamentals: APIs, authentication & databases</li>
-            <li>Becoming a more consistent and professional developer</li>
-        </ul>
-    </div>
-</div>
+        <div class="hero-meta">
+          <span>📍 Dehradun, India</span>
+          <span>📧 <a href="mailto:aariyanirala1@gmail.com">aariyanirala1@gmail.com</a></span>
+        </div>
+      </div>
 
+      <div class="hero-right">
+        <div class="hero-card">
+          <h3>Current Focus</h3>
+          <ul>
+            <li>Backend development with Node.js & Express</li>
+            <li>Building full stack apps using JavaScript & Next.js</li>
+            <li>Improving APIs, authentication & database design</li>
+            <li>Becoming a more consistent & professional developer</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <main>
-        <!-- About -->
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                I am a passionate software engineer who loves building web applications,
-                learning new technologies, and solving real-world problems through code.
-            </p>
-            <p>
-                I am pursuing B.Tech in Computer Science from Tulas Institute, Dehradun (UTU),
-                with a strong focus on full stack development, Java, and AI-powered solutions.
-            </p>
-            <p>
-                I believe in consistent practice, smart work, and building real projects that
-                actually add value.
-            </p>
-        </section>
+    <!-- ABOUT -->
+    <section id="about" class="section reveal" data-section>
+      <h2 class="section-title">About Me</h2>
+      <p class="section-text">
+        I'm a passionate software engineer currently pursuing B.Tech in Computer Science from
+        Tulas Institute, Dehradun (UTU).
+      </p>
+      <p class="section-text">
+        I enjoy building full stack applications using JavaScript, Java and AI.
+        I believe in consistency, smart work, and learning by building real projects.
+      </p>
+      <p class="section-text">
+        My goal is to become a strong full stack developer who can design, build and deploy
+        real-world systems end-to-end.
+      </p>
+    </section>
 
-        <!-- Skills -->
-        <section id="skills">
-            <h2>Skills</h2>
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal" data-section>
+      <h2 class="section-title">Skills</h2>
 
-            <div class="skills-container">
-                <div>
-                    <h3>Technical Skills</h3>
-                    <ul class="skills-list">
-                        <li><span>Frontend:</span> HTML, CSS, JavaScript, React</li>
-                        <li><span>Backend:</span> Node.js, Express</li>
-                        <li><span>Databases:</span> MongoDB, MySQL, PostgreSQL</li>
-                        <li><span>Languages:</span> Java, Python, C, C++</li>
-                        <li><span>Tools:</span> Git, GitHub, Docker, Postman</li>
-                        <li><span>Concepts:</span> REST APIs, AWT, Artificial Intelligence, Spark</li>
-                    </ul>
-                </div>
+      <div class="skills-grid">
+        <div>
+          <h3 class="section-subtitle">Technical Skills</h3>
+          <div class="skill-badges">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">React</span>
+            <span class="badge">Node.js</span>
+            <span class="badge">Express</span>
+            <span class="badge">MongoDB</span>
+            <span class="badge">MySQL</span>
+            <span class="badge">PostgreSQL</span>
+            <span class="badge">Java</span>
+            <span class="badge">Python</span>
+            <span class="badge">C</span>
+            <span class="badge">C++</span>
+            <span class="badge">REST APIs</span>
+            <span class="badge">Docker</span>
+            <span class="badge">Git & GitHub</span>
+            <span class="badge">AI / ML (Basics)</span>
+            <span class="badge">Spark (Basics)</span>
+          </div>
+        </div>
 
-                <div>
-                    <h3>Skill Level Summary</h3>
-                    <table class="skills-table">
-                        <tr>
-                            <th>Skill</th>
-                            <th>Level</th>
-                        </tr>
-                        <tr>
-                            <td>HTML & CSS</td>
-                            <td>Advanced</td>
-                        </tr>
-                        <tr>
-                            <td>JavaScript</td>
-                            <td>Intermediate</td>
-                        </tr>
-                        <tr>
-                            <td>React</td>
-                            <td>Intermediate</td>
-                        </tr>
-                        <tr>
-                            <td>Java</td>
-                            <td>Intermediate (DSA + Backend)</td>
-                        </tr>
-                        <tr>
-                            <td>Node.js</td>
-                            <td>Beginner / Intermediate</td>
-                        </tr>
-                        <tr>
-                            <td>Python & AI</td>
-                            <td>Intermediate</td>
-                        </tr>
-                    </table>
-                </div>
-            </div>
-        </section>
+        <div>
+          <h3 class="section-subtitle">Skill Overview</h3>
+          <table class="skills-table">
+            <tr>
+              <th>Skill</th>
+              <th>Level</th>
+            </tr>
+            <tr>
+              <td>HTML & CSS</td>
+              <td>Advanced</td>
+            </tr>
+            <tr>
+              <td>JavaScript</td>
+              <td>Intermediate</td>
+            </tr>
+            <tr>
+              <td>React</td>
+              <td>Intermediate</td>
+            </tr>
+            <tr>
+              <td>Java</td>
+              <td>Intermediate (DSA + Backend)</td>
+            </tr>
+            <tr>
+              <td>Node.js & Express</td>
+              <td>Beginner / Intermediate</td>
+            </tr>
+            <tr>
+              <td>Python & AI</td>
+              <td>Intermediate</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
 
-        <!-- Projects -->
-        <section id="projects">
-            <h2>Projects</h2>
-            <p class="section-subtitle">Some of the work that reflects my journey as a developer.</p>
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal" data-section>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-text">
+        Some projects that reflect my journey as a developer in full stack and AI.
+      </p>
 
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
-                <button class="filter-btn" data-filter="frontend">Frontend</button>
-                <button class="filter-btn" data-filter="ai">AI / ML</button>
-            </div>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="ai">AI / ML</button>
+      </div>
 
-            <div class="project-grid" id="projectGrid">
-                <!-- JS will inject project cards here -->
-            </div>
-        </section>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
 
-        <!-- Experience & Education -->
-        <section id="experience">
-            <h2>Experience & Education</h2>
+    <!-- EXPERIENCE & EDUCATION -->
+    <section id="experience" class="section reveal" data-section>
+      <h2 class="section-title">Experience & Education</h2>
+      <div class="exp-grid">
+        <div class="exp-card">
+          <h3 class="section-subtitle">Education</h3>
+          <ul>
+            <li>
+              <strong>B.Tech in Computer Science Engineering</strong><br />
+              Tulas Institute, Dehradun (UTU)<br />
+              2022 – 2026
+            </li>
+          </ul>
+        </div>
 
-            <div class="exp-grid">
-                <div>
-                    <h3>Education</h3>
-                    <ul>
-                        <li>
-                            <strong>B.Tech in Computer Science Engineering</strong><br>
-                            Tulas Institute, Dehradun (UTU)<br>
-                            2022 – 2026
-                        </li>
-                    </ul>
-                </div>
+        <div class="exp-card">
+          <h3 class="section-subtitle">Development Journey</h3>
+          <ul>
+            <li>Built multiple full stack & AI-based projects.</li>
+            <li>Practicing DSA in Java regularly to improve problem-solving.</li>
+            <li>Exploring backend development with Node.js, Express and databases.</li>
+            <li>Learning Docker, Spark and scalable system design concepts.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-                <div>
-                    <h3>Development Journey</h3>
-                    <ul>
-                        <li>Built multiple full stack and AI-based projects.</li>
-                        <li>Practicing DSA in Java regularly to strengthen problem solving.</li>
-                        <li>Exploring Docker, Spark, and scalable backend systems.</li>
-                        <li>Focused on writing clean, maintainable, and readable code.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal" data-section>
+      <h2 class="section-title">Contact</h2>
+      <p class="section-text">
+        Want to collaborate, hire me, or just talk about tech? Feel free to reach out.
+      </p>
 
-        <!-- Contact -->
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>If you want to collaborate, hire me, or just talk about tech — feel free to reach out.</p>
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
 
-            <div class="contact-wrapper">
-                <form id="contactForm">
-                    <label for="name">Name</label>
-                    <input id="name" type="text" name="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
 
-                    <label for="email">Email</label>
-                    <input id="email" type="email" name="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
 
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="4" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formStatus" class="form-status"></p>
+        </form>
 
-                    <button type="submit" class="btn-primary">Send Message</button>
-                    <p id="formStatus" class="form-status"></p>
-                </form>
+        <div class="contact-info">
+          <h3 class="section-subtitle">Direct Contact</h3>
+          <p>📧 Email: <a href="mailto:aariyanirala1@gmail.com">aariyanirala1@gmail.com</a></p>
+          <p>📞 Phone: <a href="tel:8228943517">+91 8228943517</a></p>
+          <p>💻 GitHub: <a href="https://github.com/ammunirala" target="_blank">github.com/ammunirala</a></p>
+          <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/amresh-nirala2003/" target="_blank">amresh-nirala2003</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
 
-                <div class="contact-info">
-                    <h3>Direct Contact</h3>
-                    <p>📧 Email: <a href="mailto:aariyanirala1@gmail.com">aariyanirala1@gmail.com</a></p>
-                    <p>📞 Phone: <a href="tel:8228943517">8228943517</a></p>
-                    <p>💻 GitHub: <a href="https://github.com/ammunirala" target="_blank">github.com/ammunirala</a></p>
-                    <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/amresh-nirala2003/" target="_blank">amresh-nirala2003</a></p>
-                </div>
-            </div>
-        </section>
-    </main>
+  <button id="scrollTopBtn" title="Back to top">↑</button>
 
-    <!-- Scroll to top -->
-    <button id="scrollTopBtn" title="Go to top">↑</button>
-
-    <footer>
-        <p>© 2025 Amresh Kumar Nirala. Built with HTML, CSS & JavaScript.</p>
-    </footer>
+  <footer class="footer">
+    <p>© <span id="yearSpan"></span> Amresh Kumar Nirala. Built with HTML, CSS & JavaScript.</p>
+  </footer>
 </body>
 </html>
